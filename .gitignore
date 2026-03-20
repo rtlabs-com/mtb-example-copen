@@ -1,3 +1,5 @@
 .mtbqueryapi
 build/
 libs/
+/pymaster/pymaster.egg-info/
+/pymaster/__pycache__/
